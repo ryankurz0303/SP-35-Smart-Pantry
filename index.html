@@ -1,11 +1,250 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>SP-35 Smart Pantry</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SP-35 Smart Pantry & Meal Planner</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f6f8;
+            color: #222;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        header {
+            background: #1f4e79;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            margin: 0 0 10px;
+            font-size: 32px;
+        }
+
+        header p {
+            margin: 5px;
+            font-size: 16px;
+        }
+
+        .section {
+            background: white;
+            padding: 22px;
+            margin-bottom: 18px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .section h2 {
+            margin-top: 0;
+            color: #1f4e79;
+        }
+
+        .team {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+        }
+
+        .member {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .photo-placeholder {
+            width: 80px;
+            height: 80px;
+            background: #ddd;
+            border-radius: 50%;
+            margin: 0 auto 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+            font-size: 12px;
+        }
+
+        .member h3 {
+            margin: 5px 0;
+        }
+
+        .member p {
+            margin: 5px 0;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .links {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        .links a {
+            display: block;
+            padding: 14px;
+            background: #1f4e79;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        .links a:hover {
+            background: #163a5a;
+        }
+
+        .status {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        footer {
+            text-align: center;
+            color: #666;
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 800px) {
+            .team {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .links {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>SP-35 Smart Pantry & Meal Planner</h1>
-    <p>CS 4850 – Senior Project</p>
-    <p>Fall 2026</p>
+
+<div class="container">
+
+    <header>
+        <h1>SP-35 Blue Smart Pantry & Meal Planner</h1>
+        <p>CS 4850 – Senior Project</p>
+        <p>Section 02 • Fall 2026</p>
+    </header>
+
+    <div class="section">
+        <h2>About the Project</h2>
+        <p>
+            Smart Pantry & Meal Planner is a project designed to help users
+            keep track of the food they have, plan meals, and reduce food waste.
+            The project includes pantry inventory, recipe suggestions,
+            expiration tracking, meal planning, and grocery list features.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Project Team</h2>
+
+        <div class="team">
+
+            <div class="member">
+                <div class="photo-placeholder">Photo</div>
+                <h3>Elijah Rigdon</h3>
+                <p>Developer</p>
+            </div>
+
+            <div class="member">
+                <div class="photo-placeholder">Photo</div>
+                <h3>Colin Creech</h3>
+                <p>Documentation / Testing</p>
+            </div>
+
+            <div class="member">
+                <div class="photo-placeholder">Photo</div>
+                <h3>Ryan Kurz</h3>
+                <p>Team Lead / Documentation</p>
+            </div>
+
+            <div class="member">
+                <div class="photo-placeholder">Photo</div>
+                <h3>James Forbes</h3>
+                <p>Developer</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Project Documents</h2>
+
+        <div class="links">
+
+            <a href="#" target="_blank">
+                Final Report
+            </a>
+
+            <a href="#" target="_blank">
+                Project Plan
+            </a>
+
+            <a href="#" target="_blank">
+                SRS
+            </a>
+
+            <a href="#" target="_blank">
+                SDD
+            </a>
+
+            <a href="#" target="_blank">
+                Development Document
+            </a>
+
+            <a href="#" target="_blank">
+                Test Plan & Report
+            </a>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Project Links</h2>
+
+        <div class="links">
+
+            <a href="#" target="_blank">
+                GitHub
+            </a>
+
+            <a href="#" target="_blank">
+                Final Presentation Video
+            </a>
+
+        </div>
+    </div>
+
+    <div class="section status">
+        <h2>Project Status</h2>
+        <p><strong>Status: [INSERT % COMPLETE]</strong></p>
+    </div>
+
+    <footer>
+        SP-35 Blue Smart Pantry & Meal Planner • CS 4850 • Fall 2026
+    </footer>
+
+</div>
+
 </body>
 </html>
