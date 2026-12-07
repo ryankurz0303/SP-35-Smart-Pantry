@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>SP-35 Smart Pantry & Meal Planner</title>
 
     <style>
@@ -47,12 +48,16 @@
             padding: 22px;
             margin-bottom: 18px;
             border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
         }
 
         .section h2 {
             margin-top: 0;
             color: #1f4e79;
+        }
+
+        .section p {
+            line-height: 1.6;
         }
 
         .team {
@@ -74,9 +79,11 @@
             background: #ddd;
             border-radius: 50%;
             margin: 0 auto 10px;
+
             display: flex;
             align-items: center;
             justify-content: center;
+
             color: #666;
             font-size: 12px;
         }
@@ -105,6 +112,7 @@
             text-decoration: none;
             text-align: center;
             border-radius: 8px;
+            transition: 0.2s;
         }
 
         .links a:hover {
@@ -113,6 +121,9 @@
 
         .status {
             text-align: center;
+        }
+
+        .status p {
             font-size: 18px;
         }
 
@@ -132,6 +143,20 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        @media (max-width: 500px) {
+            .container {
+                padding: 15px;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+
+            .team {
+                grid-template-columns: 1fr;
+            }
+        }
     </style>
 </head>
 
@@ -139,14 +164,18 @@
 
 <div class="container">
 
+    <!-- HEADER -->
     <header>
         <h1>SP-35 Blue Smart Pantry & Meal Planner</h1>
         <p>CS 4850 – Senior Project</p>
         <p>Section 02 • Fall 2026</p>
     </header>
 
+
+    <!-- PROJECT DESCRIPTION -->
     <div class="section">
         <h2>About the Project</h2>
+
         <p>
             Smart Pantry & Meal Planner is a project designed to help users
             keep track of the food they have, plan meals, and reduce food waste.
@@ -155,31 +184,48 @@
         </p>
     </div>
 
+
+    <!-- TEAM -->
     <div class="section">
         <h2>Project Team</h2>
 
         <div class="team">
 
             <div class="member">
-                <div class="photo-placeholder">Photo</div>
+                <div class="photo-placeholder">
+                    Photo
+                </div>
+
                 <h3>Elijah Rigdon</h3>
                 <p>Developer</p>
             </div>
 
+
             <div class="member">
-                <div class="photo-placeholder">Photo</div>
+                <div class="photo-placeholder">
+                    Photo
+                </div>
+
                 <h3>Colin Creech</h3>
                 <p>Documentation / Testing</p>
             </div>
 
+
             <div class="member">
-                <div class="photo-placeholder">Photo</div>
+                <div class="photo-placeholder">
+                    Photo
+                </div>
+
                 <h3>Ryan Kurz</h3>
                 <p>Team Lead / Documentation</p>
             </div>
 
+
             <div class="member">
-                <div class="photo-placeholder">Photo</div>
+                <div class="photo-placeholder">
+                    Photo
+                </div>
+
                 <h3>James Forbes</h3>
                 <p>Developer</p>
             </div>
@@ -187,47 +233,53 @@
         </div>
     </div>
 
+
+    <!-- PROJECT DOCUMENTS -->
     <div class="section">
         <h2>Project Documents</h2>
 
         <div class="links">
 
-            <a href="#" target="_blank">
-                Final Report
-            </a>
-
-            <a href="#" target="_blank">
+            <a href="SP-35-smart-pantry-and-meal-planner.pdf" target="_blank">
                 Project Plan
             </a>
 
-            <a href="#" target="_blank">
+            <a href="SP-35-Blue-Pantry-Requirements.pdf" target="_blank">
                 SRS
             </a>
 
-            <a href="#" target="_blank">
+            <a href="SP-35-Blue-Pantry-Design.pdf" target="_blank">
                 SDD
             </a>
 
-            <a href="#" target="_blank">
+            <a href="SP-35-Blue-Pantry-Development.pdf" target="_blank">
                 Development Document
             </a>
 
-            <a href="#" target="_blank">
+            <a href="SP35-Smart Pantry-STP-STR.pdf" target="_blank">
                 Test Plan & Report
+            </a>
+
+            <a href="#" target="_blank">
+                Final Report
             </a>
 
         </div>
     </div>
 
+
+    <!-- PROJECT LINKS -->
     <div class="section">
         <h2>Project Links</h2>
 
         <div class="links">
 
+            <!-- CHANGE THIS TO YOUR ACTUAL GITHUB REPOSITORY URL -->
             <a href="#" target="_blank">
                 GitHub
             </a>
 
+            <!-- ADD YOUTUBE LINK WHEN FINAL VIDEO IS READY -->
             <a href="#" target="_blank">
                 Final Presentation Video
             </a>
@@ -235,13 +287,25 @@
         </div>
     </div>
 
+
+    <!-- PROJECT STATUS -->
     <div class="section status">
         <h2>Project Status</h2>
-        <p><strong>Status: [INSERT % COMPLETE]</strong></p>
+
+        <p>
+            <strong>Status: [INSERT % COMPLETE]</strong>
+        </p>
+
+        <p>
+            Final project status will be updated as development is completed.
+        </p>
     </div>
 
+
+    <!-- FOOTER -->
     <footer>
-        SP-35 Blue Smart Pantry & Meal Planner • CS 4850 • Fall 2026
+        SP-35 Blue Smart Pantry & Meal Planner
+        • CS 4850 • Section 02 • Fall 2026
     </footer>
 
 </div>
