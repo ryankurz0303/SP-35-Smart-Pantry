@@ -1,0 +1,56 @@
+# Smart Pantry repository (smart-pantry/ = Expo app, backend/ = Node.js API)
+
+# Environment files hold real credentials. Only the .env.example templates are committed.
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Expo / Metro caches and build output
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+.metro-health-check*
+*.tsbuildinfo
+
+# Generated native projects (Expo Continuous Native Generation)
+smart-pantry/ios/
+smart-pantry/android/
+.kotlin/
+
+# Signing keys and certificates
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# Database dumps and backups (may contain real user data)
+*.sql.gz
+*.dump
+*.bak
+backup*.sql
+dump*.sql
+
+# Logs and test output
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+
+# Editor, OS and personal tool settings
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+.claude/
+AGENTS.md
+CLAUDE.md
