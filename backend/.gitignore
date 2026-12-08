@@ -1,0 +1,6 @@
+node_modules/
+# Real credentials. Only .env.example is committed.
+.env
+.env.*
+!.env.example
+*.log
